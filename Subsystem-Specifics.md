@@ -4,7 +4,7 @@ The purpose of Perception and sensing is to provide the system with information 
 |--------|-------------|
 | `/camera/camera/infra1/image_rect_raw` *(topic)* | Subscribes to Intel-Realsense image stream. |
 | `/camera/depth/image_rect_raw` *(topic)* | Subscribes to depth data information. |
-| `detection/depth` *(topic)* | Published the depth data information centered on the face of the detected object. |
+| `detection/depth` *(topic)* | Publishes the depth data information centered on the face of the detected object. |
 | `refdet.cpp` | Main node source file that detects the desired object for pickup and place task. |
 | `rs_launch.py` | Launch file which integrates the data from the Realsense camera into ROS2 as subscribable topics. |
 
