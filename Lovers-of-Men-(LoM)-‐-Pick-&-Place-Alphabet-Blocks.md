@@ -1,4 +1,4 @@
-## Project Overview
+# Project Overview
 The Pick-and-place project aims to utilise a robot with an end effector manipulator to identify and sort a group of items. Our project specifically identifies the initial poses of a variety of alphabet blocks and then manipulates them in order to spell a word by placing the blocks in order.
 
 This project demonstrates robotic block manipulation using the MoveIt Task Constructor (MTC) framework with a UR3e robot and an RG2 gripper. It combines this framework with a perception node which is utilised to identify the inital locations of the blocks which is then sent to a word solver to produce the longest word with the given letters.
@@ -16,20 +16,20 @@ This project demonstrates robotic block manipulation using the MoveIt Task Const
 
 ---
 
-## Dependencies
+# Dependencies
 
-### Hardware
+## Hardware
 - **Robot:** Universal Robots UR3e.
 - **Gripper:** OnRobot RG2.
 - **RGB-D Camera:** Realsense D435.
 - **Alphabet Bricks:** Custom made LoM Alphabet Bricks
 
-### Computing Specs
+## Computing Specs
 - **OS:** Ubuntu 22.04 (or compatible).
 - **ROS Version:** ROS 2 Humble Hawksbill.
 - **RAM:** Minimum 8GB recommended.
 
-### Software
+## Software
 - ROS 2 Humble.
 - MoveIt 2.
 - Intel-Realsense Wrapper
@@ -37,15 +37,15 @@ This project demonstrates robotic block manipulation using the MoveIt Task Const
 
 ---
 
-## Installation
+# Installation
 
-### Hardware Setup
+## Hardware Setup
 1. Assemble the UR3e robot and RG2 gripper.
 2. Ensure the workspace is clear and the robot is securely mounted.
 3. Place the provided alphabet bricks in any way to the left of the arm.
 4. Connect the robot to the control PC.
 
-### Software Setup
+## Software Setup
 1. Install all the required packages:
    ```bash
    sudo apt-get install ros-humble-ur
@@ -72,9 +72,9 @@ This project demonstrates robotic block manipulation using the MoveIt Task Const
 
 ---
 
-## Running the System
+# Running the System
 
-### Launch Commands
+## Launch Commands
 1. Start the robot simulation:
    ```bash
    ros2 launch ur3e_rg2_control start_robot.launch.py ur_type:=ur3e onrobot_type:=rg2 robot_ip:=<robot_ip_here>
@@ -100,7 +100,7 @@ This project demonstrates robotic block manipulation using the MoveIt Task Const
    ros2 launch 
    ```
 
-### Expected Outcome
+## Expected Outcome
 - The robot should pick up blocks from their initial positions and place them at the goal positions.
 
 ---
