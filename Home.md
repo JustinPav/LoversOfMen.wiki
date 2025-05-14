@@ -35,7 +35,7 @@ This project demonstrates robotic block manipulation using the MoveIt Task Const
 - ROS 2 Humble.
 - MoveIt 2.
 - Intel-Realsense Wrapper
-- ...Others...
+- Universal Robots ROS2 Driver
 
 ---
 
@@ -103,6 +103,9 @@ This project demonstrates robotic block manipulation using the MoveIt Task Const
    ```
 
 ### Expected Outcome
-- The robot should pick up blocks from their initial positions and place them at the goal positions.
+- The perception node will detect block locations and send them to the word sorting node.
+- The word sorting node will unscramble them and then publish inital and goal positions for the blocks.
+- The robot will pick up blocks from their initial positions and place them at the goal positions.
+- The robot will display that the task has been executed.
 
 ---
