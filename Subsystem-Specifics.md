@@ -10,7 +10,7 @@ The purpose of Perception and sensing is to provide the system with information 
 ---
 
 # Trajectory Planning & Motion Control 
-#### Purpose
+## Purpose
 The purpose of this subsystem is to plan and execute collision-free motion trajectories for the UR3e robot during the pick-and-place task. It leverages the MoveIt Task Constructor (MTC) framework to construct a multi-stage manipulation plan that includes approaching, grasping, lifting, transporting, and placing blocks. The subsystem is responsible for integrating perception-derived poses, generating appropriate robot motions, and safely executing them on the physical robot.
 
 ## Key Topics, Services, and Files
