@@ -20,8 +20,7 @@
    ros2 run tf2_ros static_transform_publisher \ 0 0 0 0 0 0 camera_infra1_frame world
 
    ros2 run perception refdet   --ros-args -p ref_image_paths:=" 
-   ['/home/alexander/LoversOfMen/images/F.png','/home/alexander/LoversOfMen/images/A.png','/home/alexander/LoversOfMen/images/I.png']"   -p 
-   world_frame:="map" 
+   ['/home/alexander/LoversOfMen/images/F.png','/home/alexander/LoversOfMen/images/A.png','/home/alexander/LoversOfMen/images/I.png']"
    ```
 6. Launch the GUI:
     ```bash
