@@ -17,7 +17,8 @@
    ```
 5. Launch the Perception nodes:
     ```bash
-   ros2 run perception refdet --ros-args -p ref_image_path:= *insert file path and file type here*
+   ros2 run perception refdet   --ros-args -p ref_image_paths:=" 
+['/home/alexander/LoversOfMen/images/F.png','/home/alexander/LoversOfMen/images/A.png','/home/alexander/LoversOfMen/images/I.png']"   -p world_frame:="map" 
    ```
 6. Launch the GUI:
     ```bash
