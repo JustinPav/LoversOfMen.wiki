@@ -15,20 +15,30 @@
     ```bash
    ros2 launch realsense2_camera rs_launch.py enable_color:=false enable_infra1:=true enable_depth:=true
    ```
-5. Launch the Perception nodes:
+5. Hold the camera in a known location and launch the transform publisher:
     ```bash
-   ros2 run tf2_ros static_transform_publisher \ 0 0 0 0 0 0 camera_infra1_frame world
-
-   ros2 run perception refdet   --ros-args -p ref_image_paths:=" 
-   ['/home/alexander/LoversOfMen/images/F.png','/home/alexander/LoversOfMen/images/A.png','/home/alexander/LoversOfMen/images/I.png']"
+    ros2 run tf2_ros static_transform_publisher \ 0.22 0 0.30 0 1.52 0 camera_infra1_frame world
+    ```
+6. Launch the Perception nodes:
+    ```bash
+    ros2 run perception refdet   --ros-args -p ref_image_paths:="['/path_to_ros2ws/src/LoversOfMen/images/A.png','/path_to_ros2ws/src/LoversOfMen/images/I.png','/path_to_ros2ws/src/LoversOfMen/images/F.png']"
+    ```
+6. Launch the letter sorter:
+   ```bash
+   ros2 run integration letter_sort
    ```
-6. Launch the GUI:
-    ```bash
-   python3 src/main.py
+7. Once objects are confirmed in Rviz, publish goal poses:
+   ```bash
+   ros2 topic pub /goal_block_poses geometry_msgs/msg/PoseArray "poses:
+- position: {x: 0.18, y: 0.35, z: 0.038}
+  orientation: {w: 1.0}
+- position: {x: 0.12, y: 0.35, z: 0.038}
+  orientation: {w: 1.0}
+- position: {x: 0.06, y: 0.35, z: 0.038}
+  orientation: {w: 1.0}
+- position: {x: 0.00, y: 0.35, z: 0.038}
+  orientation: {w: 1.0}"
    ```
-7. Launch the integration nodes
-    ```bash
-    ross2 launch integration coordinates_publisher coordinate_subscriber letter_sort
 
 # Expected Outcome
 - The perception node will detect block locations and send them to the word sorting node.
