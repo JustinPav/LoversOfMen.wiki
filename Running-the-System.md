@@ -31,12 +31,6 @@
    ```bash
    ros2 topic pub /goal_block_poses geometry_msgs/msg/PoseArray "poses:
    - position: {x: 0.18, y: 0.35, z: 0.038}
-     orientation: {w: 1.0}
-   - position: {x: 0.12, y: 0.35, z: 0.038}
-     orientation: {w: 1.0}
-   - position: {x: 0.06, y: 0.35, z: 0.038}
-     orientation: {w: 1.0}
-   - position: {x: 0.00, y: 0.35, z: 0.038}
      orientation: {w: 1.0}"
    ```
 
